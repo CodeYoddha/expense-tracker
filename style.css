@@ -1,0 +1,32 @@
+body{
+font-family: Arial;
+text-align:center;
+background:#f4f4f4;
+margin-top:50px;
+}
+
+input{
+padding:10px;
+margin:5px;
+}
+
+button{
+padding:10px 15px;
+background:green;
+color:white;
+border:none;
+}
+
+ul{
+list-style:none;
+padding:0;
+}
+
+li{
+background:white;
+margin:10px auto;
+padding:10px;
+width:300px;
+display:flex;
+justify-content:space-between;
+}
